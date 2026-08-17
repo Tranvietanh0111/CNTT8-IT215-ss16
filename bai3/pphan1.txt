@@ -1,0 +1,9 @@
+1. Sơ đồ quan hệ:
+- Student  và Course  có quan hệ Nhiều - Nhiều , đi qua bảng trung gian Enrollment 
+
+2. Vị trí đặt Khóa ngoại:
+- Khóa ngoại bắt buộc đặt ở bảng trung gian Enrollment
+- Lý do: Bảng Enrollment là bảng con nằm giữa, lưu trữ liên kết để đảm bảo tính toàn vẹn dữ liệu giữa sinh viên và khóa học.
+
+3. Cơ chế đồng bộ :
+- Giúp liên kết hai chiều giữa các Model

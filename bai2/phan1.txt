@@ -1,0 +1,14 @@
+1. Lỗi quan hệ 1-N (Department - Employee):
+- Vị trí: employees = relationship("Employee", back_populates="department_id") trong model Department.
+- Nguyên nhân: back_populates trỏ nhầm vào tên cột CSDL (department_id) thay vì thuộc tính quan hệ.
+- Khắc phục: Sửa back_populates="department".
+
+2. Lỗi quan hệ 1-1 (Employee - Device):
+- Vị trí: device = relationship("Device", back_populates="employee") trong model Employee.
+- Nguyên nhân: Thiếu tham số uselist=False nên SQLAlchemy hiểu nhầm thành quan hệ 1-N.
+- Khắc phục: Thêm uselist=False vào relationship của device.
+
+3. Lỗi quan hệ N-N (Employee - Project):
+- Vị trí: Khai báo relationship tại Employee và Project.
+- Nguyên nhân: Thiếu tham số secondary=employee_project.
+- Khắc phục: Thêm secondary=employee_project vào cả hai relationship.

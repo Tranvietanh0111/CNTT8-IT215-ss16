@@ -1,0 +1,7 @@
+1.
+- Fleet – Driver: 1-N
+- Driver – Car: N-N
+
+2.
+- Khóa ngoại liên kết Driver với Fleet đặt ở bảng Driver vìkhóa ngoại luôn nằm ở phía Driver để xác định mỗi tài xế thuộc đội xe nào.
+- Quan hệ  giữa Driver và Car được cấu hình qua bảng booking
